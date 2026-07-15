@@ -1,0 +1,20 @@
+# Compiled files
+*.class
+
+# Logs
+*.log
+
+# NetBeans
+nbproject/private/
+
+# Build folders
+build/
+dist/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
