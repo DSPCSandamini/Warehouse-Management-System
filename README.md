@@ -30,7 +30,9 @@ A Java EE web application built using JSP, Servlets, and MySQL. This system mana
 2. Start GlassFish Server
 3. Deploy the project and access via browser
 
-## 🧑‍💻 Author
+## 🧑‍💻 Contact
 
-- [Your Name]
-- GitHub: [your profile link]
+Charuka Sandamini
+
+LinkedIn: https://linkedin.com/in/charuka-sandamini-973361255
+GitHub: https://github.com/DSPCSandamini
